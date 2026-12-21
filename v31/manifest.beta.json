@@ -3,11 +3,11 @@
   "schemaEpoch": "v31",
   "channel": "beta",
   "version": "34.0",
-  "buildId": "34.0-vi-lam-tri-y-fork",
-  "generatedAt": "2026-12-15T06:51:31.171Z",
+  "buildId": "34.0-vi-lam-tri-y-fork-v17",
+  "generatedAt": "2026-12-21T07:05:29.000Z",
   "compatApi": 1,
   "updateMode": "manual",
-  "changelogSummary": "Bản fork nhập vai Lâm Tri Ý: một tab nhân vật chính đồng bộ một nguồn, wizard cố định Lâm Tri Ý nữ seamless, điện thoại có Tạ Vân Chu và không có liên hệ tự thân.",
+  "changelogSummary": "Bản fork nhập vai Lâm Tri Ý v17: card ép pin SHA bundle (ss) để tự bỏ cache IndexedDB cũ, một tab Lâm Tri Ý, wizard cố định Lâm Tri Ý nữ seamless không bước tên/giới tính/thân thể, điện thoại có Tạ Vân Chu không liên hệ tự thân.",
   "changelogItems": [
     "Cốt truyện tuyến dài xuyên tận thế 《Tịnh Thế Vãng Sinh Hội》, giải mã lời tiên tri đại kiếp Từ Hàng Quán và bí ẩn Cứu Thế Chủ",
     "Bổ sung tương tác tiết lộ nguy cơ tận thế tại trang nhân vật & nhiệm vụ, hỗ trợ ẩn mình điều tra, dùng trang bị bảo hộ hoặc vũ lực phá cục",
@@ -155,5 +155,5 @@
       "assetCount": 6982
     }
   },
-  "sig": "h/FC5hhvOnFnjfsxWtw1iUZ8oU3oW+HRcAzuRWnFhN277fj3Uc/W3K/DQkCJGCHxyrxl54TER7ElKJ01LtsIlQ=="
+  "sig": "s67W0JeWbvoIoT29tHjGVdaxH6a0pNVnHDN+ZpIqf7ss8suy+lCRIPEl4+8Vrxfd19kphhfJmrQXPYI8wyJHHA=="
 }
