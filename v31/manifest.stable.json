@@ -22,7 +22,7 @@
   "killSwitch": false,
   "forceChannel": null,
   "cdn": {
-    "primary": "https://TENBAN.github.io/ngan-ky-cuu-the",
+    "primary": "https://khanhtoan1220.github.io/ForMuseLucy",
     "jsdelivrMirrors": [
       "https://gcore.jsdelivr.net",
       "https://testingcf.jsdelivr.net",
@@ -96,9 +96,9 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.6bdd4e5d.bundle.js",
-      "sha256": "6bdd4e5da8be05adb88e4f154d2288e35eb3973b734cbbc94b4b6ad010aff386",
-      "bytes": 9190428,
+      "file": "bundles/panel-core.0e65674f.bundle.js",
+      "sha256": "0e65674f82ebe5b4316dd5fea0e428b4d853d657e189c7d8dfcbd37d8b9afb40",
+      "bytes": 3104977,
       "compatApi": 1,
       "critical": true,
       "lazy": false
@@ -155,5 +155,5 @@
       "assetCount": 6982
     }
   },
-  "sig": "FFn0JVZdTaQjWDg5p797SM1bvmbgcn7P5AvRaOvgDn7VaxkGzbf2ZmkLxjt0R7QjNsdqyNACVFPx4fteMZROfQ=="
+  "sig": "HNJ+V/UoS3gYVC/ubVJ0S7IgRRBfDoi2wwPRMY3919Hq+hE5AcIiuCoPzyTHj3KpgbnURgYSbY5JumRq048LJw=="
 }
