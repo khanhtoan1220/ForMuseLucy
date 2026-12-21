@@ -3,7 +3,7 @@
   "schemaEpoch": "v31",
   "channel": "beta",
   "version": "34.0",
-  "buildId": "34.0-vi-lam-tri-y-fork-v17",
+  "buildId": "34.0-vi-lam-tri-y-fork-v18",
   "generatedAt": "2026-12-21T07:05:29.000Z",
   "compatApi": 1,
   "updateMode": "manual",
@@ -64,9 +64,9 @@
       "baseSeedFallback": true
     },
     "boot": {
-      "file": "bundles/boot.68b1f2af.bundle.js",
-      "sha256": "68b1f2af1e68d215131d5322b00832afd9155db04b415007ea04569e11c6d8e8",
-      "bytes": 604296,
+      "file": "bundles/boot.721ef861.bundle.js",
+      "sha256": "721ef86181f7f554d241b171b585d6c4b2571d1e7c02dc900ad82e73fc5ade92",
+      "bytes": 600867,
       "compatApi": 1,
       "critical": true,
       "lazy": false
@@ -155,5 +155,5 @@
       "assetCount": 6982
     }
   },
-  "sig": "s67W0JeWbvoIoT29tHjGVdaxH6a0pNVnHDN+ZpIqf7ss8suy+lCRIPEl4+8Vrxfd19kphhfJmrQXPYI8wyJHHA=="
+  "sig": "mok5wTAjOZquLvLlILkpdNqqAII0CUl9rSuWtda9COx9rUssVsGSQufsVjocvNqCEVzCMJaCCGMqAwfG1yfMuQ=="
 }
