@@ -1,0 +1,159 @@
+{
+  "schema": "yinqi-cloud-manifest/v1",
+  "schemaEpoch": "v31",
+  "channel": "beta",
+  "version": "34.0",
+  "buildId": "34.0-vi-lam-tri-y-fork",
+  "generatedAt": "2026-12-15T06:51:31.171Z",
+  "compatApi": 1,
+  "updateMode": "manual",
+  "changelogSummary": "Bản fork nhập vai Lâm Tri Ý: một tab nhân vật chính đồng bộ một nguồn, wizard cố định Lâm Tri Ý nữ seamless, điện thoại có Tạ Vân Chu và không có liên hệ tự thân.",
+  "changelogItems": [
+    "Cốt truyện tuyến dài xuyên tận thế 《Tịnh Thế Vãng Sinh Hội》, giải mã lời tiên tri đại kiếp Từ Hàng Quán và bí ẩn Cứu Thế Chủ",
+    "Bổ sung tương tác tiết lộ nguy cơ tận thế tại trang nhân vật & nhiệm vụ, hỗ trợ ẩn mình điều tra, dùng trang bị bảo hộ hoặc vũ lực phá cục",
+    "Cứ điểm Đảo Giang Tâm sau tận thế bổ sung diễn biến thần quyền hai bậc, liên kết sâu với điện thoại nhỏ và ký ức tự sự YSM",
+    "Gia cố toàn diện hơn 30 hạng mục: chống lỗi 413 khi xóa tầng, miễn tử mũi tiêm đảo ngược hóa tang thi, tách DNA sinh ảnh 4 chiều và đồng bộ chuẩn Việt hóa 100%"
+  ],
+  "requiresPreinstalledMvu": false,
+  "offlineRecovery": {
+    "includesMvuBundle": true,
+    "requiresPreinstalledMvu": false
+  },
+  "killSwitch": false,
+  "forceChannel": null,
+  "cdn": {
+    "primary": "https://TENBAN.github.io/ngan-ky-cuu-the",
+    "jsdelivrMirrors": [
+      "https://gcore.jsdelivr.net",
+      "https://testingcf.jsdelivr.net",
+      "https://fastly.jsdelivr.net"
+    ]
+  },
+  "bundles": {
+    "mvu-zod": {
+      "file": "bundles/mvu-zod.cc33033a.bundle.js",
+      "mirrors": [
+        "https://gcore.jsdelivr.net/gh/MagicalAstrogy/MagVarUpdate/artifact/bundle.js",
+        "https://testingcf.jsdelivr.net/gh/MagicalAstrogy/MagVarUpdate/artifact/bundle.js",
+        "https://fastly.jsdelivr.net/gh/MagicalAstrogy/MagVarUpdate/artifact/bundle.js"
+      ],
+      "sha256": "cc33033a2f9886d0eb5e2231f862faeee8be29bd44890e38b815983269ddfdaa",
+      "bytes": 611623,
+      "compatApi": 1,
+      "critical": true,
+      "isModule": true,
+      "lazy": false,
+      "requiresPreinstalledMvu": false
+    },
+    "schema-design": {
+      "file": "bundles/schema-design.8620eb71.bundle.js",
+      "sha256": "8620eb71ddf8e46b479c2f778afe0290c96c72abda6edaab3c2eb52222d8e2b2",
+      "bytes": 58493,
+      "compatApi": 1,
+      "critical": false,
+      "lazy": false,
+      "baseSeedFallback": true
+    },
+    "value-guard": {
+      "file": "bundles/value-guard.a9c710fb.bundle.js",
+      "sha256": "a9c710fbfb5ded6838359bfa4e18ed3a4f7b0f6399d9e1e2242eef2f4fc2a999",
+      "bytes": 148980,
+      "compatApi": 1,
+      "critical": false,
+      "lazy": false,
+      "baseSeedFallback": true
+    },
+    "boot": {
+      "file": "bundles/boot.68b1f2af.bundle.js",
+      "sha256": "68b1f2af1e68d215131d5322b00832afd9155db04b415007ea04569e11c6d8e8",
+      "bytes": 604296,
+      "compatApi": 1,
+      "critical": true,
+      "lazy": false
+    },
+    "phone-ui": {
+      "file": "bundles/phone-ui.43852e2d.bundle.js",
+      "sha256": "43852e2d56a0c46be7a054798eec6fc4e9b107e225459ca8684dceb37e386b77",
+      "bytes": 4882112,
+      "compatApi": 1,
+      "critical": false,
+      "lazy": false
+    },
+    "igs-upstream": {
+      "file": "bundles/igs-upstream.0e2bd084.bundle.js",
+      "sha256": "0e2bd084fbdae9ffd73e0f82b31597f0bbd426ddb2a7c401051e032160034be2",
+      "bytes": 4964393,
+      "compatApi": 1,
+      "critical": false,
+      "lazy": true
+    },
+    "simulation-upstream": {
+      "file": "bundles/simulation-upstream.c27b0282.bundle.js",
+      "sha256": "c27b02821579a50f47ca609a821371e1b19964fc9cfde91631b9ad2721f4919a",
+      "bytes": 2856865,
+      "compatApi": 1,
+      "critical": false,
+      "lazy": true
+    },
+    "panel-core": {
+      "file": "bundles/panel-core.6bdd4e5d.bundle.js",
+      "sha256": "6bdd4e5da8be05adb88e4f154d2288e35eb3973b734cbbc94b4b6ad010aff386",
+      "bytes": 9190428,
+      "compatApi": 1,
+      "critical": true,
+      "lazy": false
+    },
+    "dialogue-v71": {
+      "file": "bundles/dialogue-v71.2bd3175e.bundle.js",
+      "sha256": "2bd3175e043a938cdf84bf9f5bd7f762c9afc350a280f98ed9335f3d03840ad6",
+      "bytes": 235310,
+      "compatApi": 1,
+      "critical": false,
+      "lazy": false
+    },
+    "bubble-lite": {
+      "file": "bundles/bubble-lite.311042f5.bundle.js",
+      "sha256": "311042f5662194b07524f8840dd4132ed66ab90c12059b0544aded98a2b886cb",
+      "bytes": 171732,
+      "compatApi": 1,
+      "critical": false,
+      "lazy": false
+    },
+    "pojia-relocate": {
+      "file": "bundles/pojia-relocate.590e6adc.bundle.js",
+      "sha256": "590e6adc0fadb19c50ed9fe39b4dd2f14106bc9ad5951bf3ae36570b23491c17",
+      "bytes": 2032,
+      "compatApi": 1,
+      "critical": false,
+      "lazy": false,
+      "baseSeedFallback": true
+    }
+  },
+  "assets": {
+    "worldbook": {
+      "file": "bundles/worldbook.46d7727b.json",
+      "sha256": "46d7727bdff861c4a66af78e9d95f2b73c5564aad01e8ae8c81d7f945ee31698",
+      "bytes": 3939276,
+      "entryCount": 185
+    },
+    "cardShell": {
+      "file": "bundles/card-shell.3048c079.json",
+      "sha256": "3048c079213b56926ec7d9e224e533925900768d1fb265580ff070cf1f979550",
+      "bytes": 318959,
+      "version": "34.0",
+      "regexCount": 34
+    },
+    "cloudMedia": {
+      "sfwMirrors": [
+        "https://sfw.66008822.xyz"
+      ],
+      "nsfwMirrors": [
+        "https://nsfw.66008822.xyz"
+      ],
+      "catalogFile": "bundles/runtime_catalog_vi.95c7d33b.json",
+      "catalogSha256": "95c7d33b08dd941a7e755fec34b8e83e2cfffb427f7cfa04c826411fed22d293",
+      "assetCount": 6982
+    }
+  },
+  "sig": "OeaC8ieSsdS1bK4HGlYS6AKzuBdaSOnp5B9l1mTAEK5YJB/gjT++5X2z1E/x5gUXh+AyDXGR4x8KSmn2zWKmZQ=="
+}
